@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environment, editor, OS
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hasil yang bisa dibuat ulang
+outputs/
+models/

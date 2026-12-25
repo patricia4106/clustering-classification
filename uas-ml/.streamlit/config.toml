@@ -1,0 +1,14 @@
+
+[theme]
+base = "dark"
+primaryColor = "#9aa0a6"
+ 
+[client]
+toolbarMode = "minimal"
+ 
+[browser]
+gatherUsageStats = false
+ 
+[server]
+showEmailPrompt = false
+ 
